@@ -1,0 +1,41 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.egg
+*.egg-info/
+
+# Virtual environment
+env/
+venv/
+.env/
+.venv/
+
+# Database
+db.sqlite3
+*.sqlite3-journal
+
+# Media and static files (generated or uploaded)
+media/
+static/
+
+# Django specific
+*.log
+local_settings.py  # Or any other local settings file not meant for production
+.secret_key
+
+# IDE-specific files (e.g., PyCharm, VS Code)
+.idea/
+.vscode/
+*.swp
+*.bak
+*.swo
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Other temporary files
+*.tmp
+*~
